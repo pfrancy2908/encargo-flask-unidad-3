@@ -1,0 +1,21 @@
+ENCARGO UNIDAD N°3 - PROGRAMACIÓN WEB
+Aplicación desarrollada con Python y Flask
+
+Repositorio GitHub:
+https://github.com/tu usuario real de GitHub./encargo-flask-unidad-3
+
+Descripción:
+Este proyecto corresponde al Encargo N°3 de la asignatura Programación Web.
+Contiene una aplicación Flask con un menú principal y dos ejercicios:
+1) Cálculo de promedio de notas y estado académico.
+2) Identificación del nombre con mayor cantidad de caracteres.
+
+Estructura del proyecto:
+- main.py
+- templates/
+- static/
+
+Autor:
+Nombre del estudiante
+
+Fecha:
